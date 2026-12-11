@@ -28,13 +28,13 @@
 | Project | What It Does | Core Stack |
 | :--- | :--- | :--- |
 | **[PulseRecover](https://github.com/rushmanthnalluri/AI-Revenue-Recovery)** ([Live](https://pulserecover-web.onrender.com/)) | AI payment reliability & revenue recovery engine — 8-class ML root-cause classifier, YAML policy-gated retries, 678+ backend & E2E tests | `Python` `FastAPI` `scikit-learn` `Next.js 15` `Docker` |
-| **[SyncRoute Forge](https://github.com/rushmanthnalluri/Sync-Router)** | Autonomous coding agent & universal AI gateway with path-contained sandbox execution and multi-provider fallback | `TypeScript` `Docker` `NVIDIA Nemotron` |
+| **[StudyMate AI](https://github.com/rushmanthnalluri/study-mate)** | AI study companion grounded in course materials, past papers & rubrics (668 commits) | `TypeScript` `React` `Express` `MongoDB` |
 | **[TaskForge](https://github.com/rushmanthnalluri/task-forge)** | High-performance C11 async thread-pool engine with bounded ring buffers, work-stealing deques & composable futures | `C11` `POSIX pthreads` `Atomics` |
 | **[Helm](https://github.com/rushmanthnalluri/helm)** | Open-source Windows desktop assistant & on-device Whisper caret dictation (`Ctrl+Alt+Space`) with durable memory | `Python` `Whisper` `Win32 UIA` `Ollama` |
-| **[Placement Predict](https://github.com/rushmanthnalluri/placement-predict)** | End-to-end ML pipeline with live EDA, 3-model comparison (**0.973 ROC-AUC** GBM), JSON API & forensic audit | `Python` `Flask` `scikit-learn` `Docker` |
-| **[Modular Component Showcase](https://github.com/rushmanthnalluri/modular-component-showcase-application)** | Production-style full-stack UI component platform spanning dual backends and polyglot persistence | `React` `Node.js` `FastAPI` `PostgreSQL` `MongoDB` |
+| **[SyncRoute Forge](https://github.com/rushmanthnalluri/Sync-Router)** | Autonomous coding agent & universal AI gateway with path-contained sandbox execution and multi-provider fallback | `TypeScript` `Docker` `NVIDIA Nemotron` |
+| **[EduTrack](https://github.com/rushmanthnalluri/EduTrack-Intelligent-University-Academic-Platform)** | University academic management & analytics platform with custom DSA, Swing GUI, CLI & built-in REST API | `Java 21` `DSA` `REST API` `Swing` |
 
-> **More Notable Builds:** [StudyMate AI](https://github.com/rushmanthnalluri/study-mate) (668 commits · TypeScript/React/MongoDB) · [ShellForge](https://github.com/rushmanthnalluri/shellforge) (Unix shell in C) · [EduTrack](https://github.com/rushmanthnalluri/EduTrack-Intelligent-University-Academic-Platform) (Java 21 DSA + REST API) · [Tutor AI](https://github.com/rushmanthnalluri/tutor-ai) (FastAPI + React 19 + Gemini/PyTorch)
+> **More Notable Builds:** [ShellForge](https://github.com/rushmanthnalluri/shellforge) (Unix shell in C) · [Tutor AI](https://github.com/rushmanthnalluri/tutor-ai) (FastAPI + React 19 + Gemini/PyTorch) · [Modular Component Showcase](https://github.com/rushmanthnalluri/modular-component-showcase-application) (React + Node/FastAPI + Postgres/MongoDB) · [Placement Predict](https://github.com/rushmanthnalluri/placement-predict) (Flask + scikit-learn · 0.973 ROC-AUC)
 
 ---
 
