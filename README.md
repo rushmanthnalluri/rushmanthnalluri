@@ -2,9 +2,9 @@
 
 # Hi, I'm Rushmanth Nalluri 👋
 
-**Computer Science @ KL University · Full-Stack, AI/ML & C11 Systems Engineer**
+**Computer Science @ KL University · Full-Stack, AI/ML Engineer**
 
-*Building autonomous AI agents, production ML pipelines, full-stack web platforms, and low-level concurrent systems.*
+*Building autonomous AI agents, production ML pipelines, full-stack web platforms.*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-GitHub_Pages-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://rushmanthnalluri.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rushmanthnalluri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rushmanthnalluri)
