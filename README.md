@@ -31,16 +31,16 @@
 | **[StudyMate AI](https://github.com/rushmanthnalluri/study-mate)** | AI study companion grounded in course materials, past papers & rubrics (668 commits) | `TypeScript` `React` `Express` `MongoDB` |
 | **[TaskForge](https://github.com/rushmanthnalluri/task-forge)** | High-performance C11 async thread-pool engine with bounded ring buffers, work-stealing deques & composable futures | `C11` `POSIX pthreads` `Atomics` |
 | **[Helm](https://github.com/rushmanthnalluri/helm)** | Open-source Windows desktop assistant & on-device Whisper caret dictation (`Ctrl+Alt+Space`) with durable memory | `Python` `Whisper` `Win32 UIA` `Ollama` |
-| **[SyncRoute Forge](https://github.com/rushmanthnalluri/Sync-Router)** | Autonomous coding agent & universal AI gateway with path-contained sandbox execution and multi-provider fallback | `TypeScript` `Docker` `NVIDIA Nemotron` |
+| **[Placement Predict](https://github.com/rushmanthnalluri/placement-predict)** ([Live](https://placement-predict-p2z1.onrender.com) · [Showcase](https://rushmanthnalluri.github.io/placement-predict/)) | End-to-end ML pipeline predicting student placements — 3-model comparison (0.973 ROC-AUC), live EDA, JSON API, Docker & CI | `Python` `Flask` `scikit-learn` `Docker` |
 | **[EduTrack](https://github.com/rushmanthnalluri/EduTrack-Intelligent-University-Academic-Platform)** | University academic management & analytics platform with custom DSA, Swing GUI, CLI & built-in REST API | `Java 21` `DSA` `REST API` `Swing` |
 
-> **More Notable Builds:** [ShellForge](https://github.com/rushmanthnalluri/shellforge) (Unix shell in C) · [Tutor AI](https://github.com/rushmanthnalluri/tutor-ai) (FastAPI + React 19 + Gemini/PyTorch) · [Modular Component Showcase](https://github.com/rushmanthnalluri/modular-component-showcase-application) (React + Node/FastAPI + Postgres/MongoDB) · [Placement Predict](https://github.com/rushmanthnalluri/placement-predict) (Flask + scikit-learn · 0.973 ROC-AUC)
+> **More Notable Builds:** [Modular Component Showcase](https://github.com/rushmanthnalluri/modular-component-showcase-application) ([Live](https://rushmanthnalluri.github.io/modular-component-showcase-application/)) (React + Node/FastAPI + Postgres/MongoDB) · [ShellForge](https://github.com/rushmanthnalluri/shellforge) (Unix shell in C)
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Languages**  
+**Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -48,14 +48,14 @@
 ![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-**AI / ML & Data**  
+**AI / ML & Data**
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Google Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
-**Web, Backend & Infra**  
+**Web, Backend & Infra**
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -76,7 +76,7 @@
 <div align="center">
 
 ![Contributions](https://img.shields.io/badge/Contributions_(Last_Year)-2%2C431-16A34A?style=for-the-badge&logo=github&logoColor=white)
-![Repositories](https://img.shields.io/badge/Repositories-47-2563EB?style=for-the-badge&logo=git&logoColor=white)
+![Repositories](https://img.shields.io/badge/Repositories-49-2563EB?style=for-the-badge&logo=git&logoColor=white)
 ![Achievements](https://img.shields.io/badge/Achievements-Pull_Shark_x2_%C2%B7_Pair_Extraordinaire-7C3AED?style=for-the-badge&logo=githubsponsors&logoColor=white)
 
 </div>
