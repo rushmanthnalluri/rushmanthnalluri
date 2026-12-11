@@ -74,6 +74,9 @@
 - ⚡ **Open to:** Software Engineering, Full-Stack, AI/ML & Systems Internships / New Grad Roles
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rushmanthnalluri&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rushmanthnalluri&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+
+![Contributions](https://img.shields.io/badge/Contributions_(Last_Year)-2%2C431-16A34A?style=for-the-badge&logo=github&logoColor=white)
+![Repositories](https://img.shields.io/badge/Repositories-47-2563EB?style=for-the-badge&logo=git&logoColor=white)
+![Achievements](https://img.shields.io/badge/Achievements-Pull_Shark_x2_%C2%B7_Pair_Extraordinaire-7C3AED?style=for-the-badge&logo=githubsponsors&logoColor=white)
+
 </div>
