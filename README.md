@@ -6,7 +6,7 @@
 
 *Building autonomous AI agents, production ML pipelines, full-stack web platforms, and low-level concurrent systems.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-CloudFront-2563EB?style=for-the-badge&logo=amazonaws&logoColor=white)](https://d11q7nlxxrnrn0.cloudfront.net/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-GitHub_Pages-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://rushmanthnalluri.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rushmanthnalluri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rushmanthnalluri)
 [![Email](https://img.shields.io/badge/Email-rushmanth21%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rushmanth21@gmail.com)
 [![GitHub](https://img.shields.io/badge/2%2C400%2B_Contributions-Last_Year-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rushmanthnalluri)
