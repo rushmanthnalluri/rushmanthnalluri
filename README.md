@@ -1,82 +1,48 @@
-<div align="center">
+# Hi, I'm Rushmanth Nalluri
 
-# Hi, I'm Rushmanth Nalluri 👋
+**Computer Science undergraduate at KL University, India**  
+Building accessible software, applied AI/ML systems, and dependable backend services.
 
-**Computer Science @ KL University · Full-Stack, AI/ML Engineer**
+[Portfolio](https://rushmanthnalluri.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/rushmanthnalluri/) · [Email](mailto:rushmanth21@gmail.com)
 
-*Building autonomous AI agents, production ML pipelines, full-stack web platforms.*
+## What I'm working on
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-GitHub_Pages-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://rushmanthnalluri.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-rushmanthnalluri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rushmanthnalluri)
-[![Email](https://img.shields.io/badge/Email-rushmanth21%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rushmanth21@gmail.com)
-[![GitHub](https://img.shields.io/badge/2%2C400%2B_Contributions-Last_Year-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rushmanthnalluri)
+- **Accessibility and open source:** Voice-first Android interaction, local dictation, and tools that make software more accessible and affordable.
+- **Applied AI/ML:** Model training and evaluation, calibrated predictions, LLM integrations, and practical decision-support applications.
+- **Software and systems engineering:** Backend APIs, full-stack applications, concurrent programming in C, automated testing, and CI.
 
-</div>
+## Featured projects
 
----
-
-### 🚀 Engineering Focus
-
-- **AI/ML & Agentic Systems:** Autonomous coding agents, multi-provider LLM resilience routers, on-device Whisper dictation, and calibrated `scikit-learn` / `PyTorch` pipelines.
-- **Full-Stack & Cloud Platforms:** End-to-end production apps with **FastAPI**, **Next.js**, **React**, **TypeScript**, **Node.js**, **PostgreSQL**, **MongoDB**, and **Docker**.
-- **Systems & Concurrency (C11):** Lock-aware bounded ring-buffer thread pools, work-stealing deques, composable futures, and POSIX Unix shells built from scratch.
-
----
-
-### 🏆 Flagship Projects
-
-| Project | What It Does | Core Stack |
+| Project | Engineering focus | Stack |
 | :--- | :--- | :--- |
-| **[PulseRecover](https://github.com/rushmanthnalluri/AI-Revenue-Recovery)** ([Live](https://pulserecover-web.onrender.com/)) | AI payment reliability & revenue recovery engine — 8-class ML root-cause classifier, YAML policy-gated retries, 678+ backend & E2E tests | `Python` `FastAPI` `scikit-learn` `Next.js 15` `Docker` |
-| **[StudyMate AI](https://github.com/rushmanthnalluri/study-mate)** | AI study companion grounded in course materials, past papers & rubrics (668 commits) | `TypeScript` `React` `Express` `MongoDB` |
-| **[TaskForge](https://github.com/rushmanthnalluri/task-forge)** | High-performance C11 async thread-pool engine with bounded ring buffers, work-stealing deques & composable futures | `C11` `POSIX pthreads` `Atomics` |
-| **[Helm](https://github.com/rushmanthnalluri/helm)** | Open-source Windows desktop assistant & on-device Whisper caret dictation (`Ctrl+Alt+Space`) with durable memory | `Python` `Whisper` `Win32 UIA` `Ollama` |
-| **[Placement Predict](https://github.com/rushmanthnalluri/placement-predict)** ([Live](https://placement-predict-p2z1.onrender.com) · [Showcase](https://rushmanthnalluri.github.io/placement-predict/)) | End-to-end ML pipeline predicting student placements — 3-model comparison (0.973 ROC-AUC), live EDA, JSON API, Docker & CI | `Python` `Flask` `scikit-learn` `Docker` |
-| **[EduTrack](https://github.com/rushmanthnalluri/EduTrack-Intelligent-University-Academic-Platform)** | University academic management & analytics platform with custom DSA, Swing GUI, CLI & built-in REST API | `Java 21` `DSA` `REST API` `Swing` |
+| [Skyfall Mobile](https://github.com/rushmanthnalluri/skyfall-mobile) | Voice-first Android accessibility for people with limited or no touchscreen access. Spoken navigation, guided recovery, and encrypted local draft checkpoints. | Kotlin · Android |
+| [Open Source Alternatives](https://github.com/rushmanthnalluri/open-source-alternatives) · [Try it](https://rushmanthnalluri.github.io/open-source-alternatives/) | Searchable catalog of open-source alternatives, free-tier developer services, and public APIs, with an offline CLI, source attribution, and usage caveats. | Python · JavaScript |
+| [PulseRecover](https://github.com/rushmanthnalluri/AI-Revenue-Recovery) | Payment failure diagnosis and recovery prototype with time-aware model evaluation, calibration, and a recovery operations console. | Python · FastAPI · scikit-learn · Next.js |
+| [TaskForge](https://github.com/rushmanthnalluri/task-forge) | C11 concurrent task execution engine with bounded queues, work stealing, and futures. | C11 · POSIX threads |
+| [Helm](https://github.com/rushmanthnalluri/helm) | Windows desktop assistant with local Whisper dictation and focused-window checks before inserting transcribed text. | Python · Whisper · Win32 |
+| [PropPulse](https://github.com/rushmanthnalluri/prop-pulse) | Property valuation and sale-probability modeling, with prediction APIs and a React dashboard. | Python · FastAPI · React |
+| [StudyMate AI](https://github.com/rushmanthnalluri/study-mate) | Study companion with an offline knowledge engine and configurable LLM providers. | TypeScript · React · Express · MongoDB |
 
-> **More Notable Builds:** [Modular Component Showcase](https://github.com/rushmanthnalluri/modular-component-showcase-application) ([Live](https://rushmanthnalluri.github.io/modular-component-showcase-application/)) (React + Node/FastAPI + Postgres/MongoDB) · [ShellForge](https://github.com/rushmanthnalluri/shellforge) (Unix shell in C)
+### Other projects
 
----
+- [Placement Predict](https://github.com/rushmanthnalluri/placement-predict) — student placement prediction, model comparison, and a Flask API.
+- [ShellForge](https://github.com/rushmanthnalluri/shellforge) — POSIX-style shell in C with parsing, pipelines, redirection, and job control.
+- [EduTrack](https://github.com/rushmanthnalluri/EduTrack-Intelligent-University-Academic-Platform) — academic management and data structures in Java, with Swing and a REST API.
+- [Modular Component Showcase](https://github.com/rushmanthnalluri/modular-component-showcase-application) — modular full-stack web application covering reusable UI and backend services.
 
-### 🛠️ Tech Stack
+## Technical toolkit
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C11-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+| Area | Technologies |
+| :--- | :--- |
+| Languages | Python, TypeScript, JavaScript, Kotlin, C, Java, SQL |
+| AI/ML | scikit-learn, PyTorch, Whisper, Ollama |
+| Web & backend | FastAPI, Flask, React, Next.js, Node.js, Express |
+| Data & infrastructure | PostgreSQL, MongoDB, Docker, Git, GitHub Actions |
 
-**AI / ML & Data**
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Google Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+## Education and opportunities
 
-**Web, Backend & Infra**
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+I'm pursuing a B.Tech in Computer Science and Engineering at **KL University**. My [portfolio](https://rushmanthnalluri.github.io/portfolio/) includes coursework and certificate details.
 
----
+I'm interested in **software engineering, AI/ML, backend, and systems internships**, as well as open-source collaboration. I use AI-assisted tools where useful and value clear documentation, reproducible evaluations, and honest reporting of limitations.
 
-### 📊 GitHub Activity & Credentials
-
-- 🎓 **Education & Coursework:** B.Tech Computer Science @ **KL University** · Certifications from **Stanford**, **UC San Diego**, **DeepLearning.AI**, and **AWS**
-- ⚡ **Open to:** Software Engineering, Full-Stack, AI/ML & Systems Internships / New Grad Roles
-
-<div align="center">
-
-![Contributions](https://img.shields.io/badge/Contributions_(Last_Year)-2%2C431-16A34A?style=for-the-badge&logo=github&logoColor=white)
-![Repositories](https://img.shields.io/badge/Repositories-49-2563EB?style=for-the-badge&logo=git&logoColor=white)
-![Achievements](https://img.shields.io/badge/Achievements-Pull_Shark_x2_%C2%B7_Pair_Extraordinaire-7C3AED?style=for-the-badge&logo=githubsponsors&logoColor=white)
-
-</div>
+If you're interested in collaborating or have feedback on a project, please open an issue in its repository or reach out through [LinkedIn](https://www.linkedin.com/in/rushmanthnalluri/).
